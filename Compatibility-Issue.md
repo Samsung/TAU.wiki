@@ -10,6 +10,8 @@ We will upload some versions to keep the compatibility of TAU.
 
 Please check your version and update your TAU version.
 
+### Wearable
+
 |Version|Link|
 |---|---|
 |0.13.29|[Download](https://github.com/Samsung/TAU/releases/download/csp/tau_0.13.29+fix_inlineJS.zip)|
