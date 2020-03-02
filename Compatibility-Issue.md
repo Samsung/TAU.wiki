@@ -2,7 +2,7 @@
 
 In latest Chrome, the inline script is not evaluated on the HTML because of the [CSP](https://developer.chrome.com/extensions/contentSecurityPolicy).
 
-As a result, some apps using older version TAU may not work properly in Tizen 5.5
+As a result, some apps was using older version TAU may not work properly in Tizen 5.5
 
 So If your app is using the version before a [patch](https://github.com/Samsung/TAU/commit/c31e728072792108efc4f9d25c03e54582b62f8a) for compatibility, you need to update the TAU version.
 
