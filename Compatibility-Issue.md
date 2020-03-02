@@ -12,7 +12,7 @@ Please check your version and update your TAU version.
 
 |Version|Link|
 |---|---|
-|0.13.29|   |
-|0.11.8|   |
-|0.11.4| |
-|0.10.30| |
+|0.13.29|[Download](https://github.com/Samsung/TAU/releases/download/csp/tau_0.13.29+fix_inlineJS.zip)|
+|0.11.8|[Download](https://github.com/Samsung/TAU/releases/download/csp/tau_0.11.8+fix_inlineJS.zip)|
+|0.11.4|[Download](https://github.com/Samsung/TAU/releases/download/csp/tau_0.11.4+fix_inlineJS.zip)|
+|0.10.30|[Download](https://github.com/Samsung/TAU/releases/download/csp/tau_0.10.30+fix_inlineJS.zip)|
