@@ -10,7 +10,7 @@ We will upload some versions to keep the compatibility of TAU.
 
 Please check your version and update your TAU version.
 
-### Wearable
+### For Wearable
 
 |Version|Link|
 |---|---|
