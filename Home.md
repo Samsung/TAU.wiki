@@ -9,7 +9,7 @@ See [CONTRIBUTING.md](https://github.com/Samsung/TAU/blob/tau_1.2/CONTRIBUTING.m
 
 ### Adding public API
 All methods which are going to be public should be denoted with @public tag
-See [https://jsdoc.app/tags-public.html]
+See https://jsdoc.app/tags-public.html
 
 ## App development with TAU
 Visit [http://samsung.github.io/TAU/](http://samsung.github.io/TAU/) for general TAU documentation
