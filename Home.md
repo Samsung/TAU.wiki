@@ -11,6 +11,10 @@ See [CONTRIBUTING.md](https://github.com/Samsung/TAU/blob/tau_1.2/CONTRIBUTING.m
 All methods which are going to be public should be denoted with @public tag
 See [@public at jsdoc](https://jsdoc.app/tags-public.html)
 
+### Using X_base ion CSS
+- use @px_base for size of elements, spacing etc.
+- use @sp_base for font size
+
 ## App development with TAU
 Visit [http://samsung.github.io/TAU/](http://samsung.github.io/TAU/) for general TAU documentation
 
