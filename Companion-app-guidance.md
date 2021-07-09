@@ -37,7 +37,7 @@
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-3.png)
 
-4. Choose 'Archive file' (global service) : Video.wgt
+4. Choose 'Archive file' (global service) : [Video.wgt](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/Video.wgt)
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-4.png)
 
@@ -71,7 +71,7 @@ $ sdb root on
 # Check whether google web page is loaded or not
 $ sdb shell /usr/apps/org.tizen.chromium-efl/bin/efl_webview_app http://google.com
 ```
-2. MDE F/W : DeviceHome.wgt
+2. MDE F/W : [DeviceHome.wgt](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/DeviceHome.wgt)
 ```
 $ sdb root on
 # Install MDE F/W
