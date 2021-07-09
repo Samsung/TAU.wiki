@@ -30,29 +30,37 @@
 1. Run Tizen SDK
 
 2. Import attached wgt file
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-2.png)
 
 3. Choose Tizen Project
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-3.png)
 
 4. Choose 'Archive file' (global service) : Video.wgt
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-4.png)
 
 5. Fix your codes.
 6. Choose 'Build Signed Package'
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-6-1.png)
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-6-2.png)
 
 7. The wgt file will be generated.
 
 # Run TV Emulator
 1. Search & execute 'Emulator Manager' on Ubuntu or Windows
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/2-1.png)
 
 2. Click 'Launch' button
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/2-2.png)
 
 3. Launched TV Emulator
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/2-3.png)
 
 
@@ -74,12 +82,15 @@ $ sdb shell app_launcher -s QKatUa7aon.Service
 
 # Launch Device Home
 1. [Host Web Brower] Load http://www.devicehome.net in web browser and input ID 'xxxxxxx@gmail.com'.
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/3-1.png)
 
 2. [Host Web Brower] Choose available 'Tizen Emulator [127.0.0.1]'
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/3-2.png)
 
 3. [Host Web Brower] Device home is loaded
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/3-3.png)
 
 
@@ -94,12 +105,15 @@ $ sdb forward tcp:9000 tcp:9000
 $ sdb install /PATH/TO/Video.wgt
 ```
 2. [Host Web Brower] Click the 'Video' icon in device home
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/4-2.png)
 
 3. [Host Web Brower] Play video and click 'Play on Tizen Screen'
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/4-3.png)
 
 4. [TV Emulator] The cooking video is synchronously played on Tizen screen.
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/4-4.png)
 
 # Run Debugging Tool
@@ -112,6 +126,7 @@ $ sdb install /PATH/TO/Video.wgt
 
 # Trouble shooting
 1. Snapshot of Windows10
+
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/5-1.png)
 
 2. app_launcher -s QKatUa7aon.Service
