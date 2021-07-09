@@ -10,15 +10,20 @@
    https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html
 
 4. Install Debugging Tool
-#    Install sdbd-plugin-3.8.4-1.i686.rpm
-```
-# Copy and reboot TV emulator
-$ cp sdbd-plugin-3.8.4-1.i686.rpm /PATH/TO/tizen-studio/platforms/tizen-6.0/tv-samsung/emulator-images/add-ons/package_folder
-```
+   Install sdbd-plugin-3.8.4-1.i686.rpm
+
+   ```
+   # Copy and reboot TV emulator
+   $ cp sdbd-plugin-3.8.4-1.i686.rpm /PATH/TO/tizen-studio/platforms/tizen-6.0/tv-samsung/emulator-images/add-ons/package_folder
+   ```
 
 5. Set up TV Emulator configuration
 
    [Only for Ubuntu] Configuration file for UDP forwarding : vm_launch.conf
+
+   ```
+   $ cp vm_config.xml /PATH/TO/tizen-studio-data/emulator/vms/T-samsung-6.0-x86/vm_launch.conf
+   ```
  
 # Make App Package
 
