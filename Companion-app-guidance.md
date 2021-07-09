@@ -10,7 +10,7 @@
    https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html
 
 4. Install Debugging Tool
-   Install [sdbd-plugin-3.8.4-1.i686.rpm](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/sdbd-plugin-3.8.4-1.i686.rpm)
+   Install [sdbd-plugin-3.8.4-1.i686.rpm](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/sdbd-plugin-3.8.4-1.i686.rpm)
 
    ```
    # Copy and reboot TV emulator
@@ -19,7 +19,7 @@
 
 5. Set up TV Emulator configuration
 
-   [Only for Ubuntu] Configuration file for UDP forwarding : [vm_launch.conf](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/vm_launch.conf)
+   [Only for Ubuntu] Configuration file for UDP forwarding : [vm_launch.conf](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/vm_launch.conf)
 
    ```
    $ cp vm_config.xml /PATH/TO/tizen-studio-data/emulator/vms/T-samsung-6.0-x86/vm_launch.conf
@@ -37,7 +37,7 @@
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-3.png)
 
-4. Choose 'Archive file' (global service) : [Video.wgt](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/Video.wgt)
+4. Choose 'Archive file' (global service) : [Video.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/Video.wgt)
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-4.png)
 
@@ -71,7 +71,8 @@ $ sdb root on
 # Check whether google web page is loaded or not
 $ sdb shell /usr/apps/org.tizen.chromium-efl/bin/efl_webview_app http://google.com
 ```
-2. MDE F/W : [DeviceHome.wgt](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/DeviceHome.wgt)
+2. MDE F/W : [DeviceHome.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/DeviceHome.wgt)
+
 ```
 $ sdb root on
 # Install MDE F/W
@@ -81,7 +82,7 @@ $ sdb shell app_launcher -s QKatUa7aon.Service
 ```
 
 # Launch Device Home
-1. [Host Web Brower] Load http://www.devicehome.net in web browser and input ID 'xxxxxxx@gmail.com'.
+1. [Host Web Brower] Load http://www.devicehome.net in web browser and input ID 'stester81@gmail.com'.
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/3-1.png)
 
