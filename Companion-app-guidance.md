@@ -57,7 +57,7 @@ $ sdb shell app_launcher -s QKatUa7aon.Service
 ```
 
 # Launch Device Home
-1. [Host Web Brower] Load http://www.devicehome.net in web browser and input ID 'stester81@gmail.com'.
+1. [Host Web Brower] Load http://www.devicehome.net in web browser and input ID 'xxxxxxx@gmail.com'.
 
 2. [Host Web Brower] Choose available 'Tizen Emulator [127.0.0.1]'
 
