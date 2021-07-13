@@ -15,9 +15,15 @@
 # Set up TV Target
 
 1. Usb to Ethernet 을 이용하여 Linux PC와 TV 연결
+
+![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/t-1.png)
+
 2. Linux PC IP 설정
    1. Usb to Ethernet 을 연결하면 network 장치가 하나 더 생기는데 아래와 같이 IP를 설정해 줍니다.
    2. IP는 192.168.250.1로 설정
+   
+   ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/t-2.png)
+
    3. sdb 연결 (host linux PC에서 수행)
       * TV Target에서는 기본적으로 관련 기능이 활성화 되어 있고, default IP는 "192.168.250.250"으로 설정되어 있음
       ```bash
