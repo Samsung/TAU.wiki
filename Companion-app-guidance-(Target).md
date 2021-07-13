@@ -10,7 +10,7 @@
    * https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html
 
 4. How to use DevicePubSub library
-   * https://code.sec.samsung.net/confluence/display/TIZWFC/%5BMDE%5D+How+to+use+DevicePubSub+library
+   * https://github.com/Samsung/TAU/wiki/How-to-use-DevicePubSub-library
 
 # Set up TV Target
 
