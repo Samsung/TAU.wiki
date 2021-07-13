@@ -14,18 +14,18 @@
 
 # Set up TV Target
 
-1. Usb to Ethernet 을 이용하여 Linux PC와 TV 연결
+1. Connect between Linux PC and TV using Usb to Enternet
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/t-1.png)
 
-2. Linux PC IP 설정
-   1. Usb to Ethernet 을 연결하면 network 장치가 하나 더 생기는데 아래와 같이 IP를 설정해 줍니다.
-   2. IP는 192.168.250.1로 설정
+2. Setup IP address on Linux PC
+   1. When Usb to Ethernet is connected, new network device appeared. Setup the IP address as shown below.
+   2. Set the IP with "192.168.250.1"
    
    ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/t-2.png)
 
-   3. sdb 연결 (host linux PC에서 수행)
-      * TV Target에서는 기본적으로 관련 기능이 활성화 되어 있고, default IP는 "192.168.250.250"으로 설정되어 있음
+   3. Connect the sdb on host linux PC
+      * In the TV target, sdb related features are enabled by default, and the default IP is set to "192.168.260.260".
       ```bash
       $ sdb connect 192.168.250.250
       $ sdb root on
@@ -60,7 +60,7 @@
 
 1. MDE F/W : [DeviceHome.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/DeviceHome.wgt)
 ``` bash
-# TV에서 Samsung account 로그인 후 아래 명령어 수행
+# Log in to your Samsung account on TV and execute the following commands
 $ sdb root on
 # Install MDE F/W
 $ sdb install /PATH/TO/DeviceHome.wgt
@@ -69,7 +69,7 @@ $ sdb shell app_launcher -s QKatUa7aon.Service
 ```
 
 # Launch Device Home
-1. TV 단말이 접속된 Wi-Fi 망에 모바일 접속
+1. Connect the mobile to the same Wi-Fi network to which the TV is connected
 2. [Host Web Brower] Load http://www.devicehome.net in web browser and input your Samsung account logged in TV.
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/3-1.png)
