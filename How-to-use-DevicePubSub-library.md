@@ -15,6 +15,7 @@
 </widget>
 ```
 
+
 2. Local client code (Package ID is OZBS6gG8Jl in this example)
 
 **index.html**
@@ -40,6 +41,7 @@ function onSubscribe(msg) {
 }
 devicePubSub.publish('local publishing', {data : 'topic from local device'});
 ```
+
 
 3. Remote client code (Package ID is OZBS6gG8Jl in this example)
 
