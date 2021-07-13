@@ -96,7 +96,7 @@ $ sdb shell app_launcher -s QKatUa7aon.Service
 
 
 # Install & Execute App
-1. Install Sample App [Video.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/Video.wgt)
+1. Install Sample App : [Video.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/Video.wgt)
 ```
 
 $ sdb root on
