@@ -9,8 +9,8 @@
 3. Create Samsung certificates
    * https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/creating-certificates.html
 
-4. How to use DevicePubSub library
-   * https://github.com/Samsung/TAU/wiki/How-to-use-DevicePubSub-library
+4. How to develop MDE app
+   * https://github.com/Samsung/TAU/wiki/How-to-develop-companion-application
 
 # Set up TV Target
 
