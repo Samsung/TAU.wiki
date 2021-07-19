@@ -25,7 +25,7 @@
    $ cp vm_config.xml /PATH/TO/tizen-studio-data/emulator/vms/T-samsung-6.0-x86/vm_launch.conf
    ```
 
-6. How to develop MDE app
+6. How to develop companion app
 
    https://github.com/Samsung/TAU/wiki/How-to-develop-companion-application
  
