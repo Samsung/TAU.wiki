@@ -19,8 +19,10 @@
 
    **confix.xml**
    ``` xml
-   <?xml>
-   <widget>
+   <?xml version="1.0" encoding="UTF-8"?>
+   <widget xmlns:tizen="http://tizen.org/ns/widgets" xmlns="http://www.w3.org/ns/widgets" id="http://yourdomain/Single" version="1.0.0" viewmodes="maximized">
+     <tizen:application id=OZBS6gG8Jl.Sample" package="OZBS6gG8Jl" required_version="6.0"/>
+     <content src="client.html/>
    </widget>
    ```
 
