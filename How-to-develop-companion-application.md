@@ -76,6 +76,7 @@
 
 3. Client Resource (Package ID is OZBS6gG8Jl in this example)
    The Javascript libraries are provided by template 'Video.wgt' to communicate between host and (remote) clients.
+
    **shared/res/client/client.html**
    ``` html
    <head>
@@ -87,6 +88,7 @@
      <script src="js/client.js"></script>
    </head>
    ```
+
    **shared/res/client/js/client.js**
    ```js
    var devicePubSub = new DevicePubSub('OZBS6gG8Jl', onMessage);
