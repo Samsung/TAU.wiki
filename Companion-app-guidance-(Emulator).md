@@ -33,7 +33,7 @@
 
 1. Run Tizen SDK
 
-2. Import attached wgt file
+2. Import attached wgt file [Video](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/Video.wgt)
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-2.png)
 
