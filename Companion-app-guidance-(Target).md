@@ -48,14 +48,17 @@
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-4.png)
 
-5. Fix your codes.
-6. Choose 'Build Signed Package'
+5. Choose your profile and Tizen version
+
+6. Fix your codes.
+
+7. Choose 'Build Signed Package'
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-6-1.png)
 
 ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-6-2.png)
 
-7. The wgt file will be generated.
+8. The wgt file will be generated.
 
 # Install & Launch MDE Framework
 
