@@ -20,11 +20,12 @@
 
 2. Setup IP address on Linux PC
    1. When Usb to Ethernet is connected, new network device appeared. Setup the IP address as shown below.
+
    2. Set the IP with "192.168.250.1"
    
    ![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/t-2.png)
 
-   3. Connect the sdb on host linux PC
+3. Connect the sdb on host linux PC
       * In the TV target, sdb related features are enabled by default, and the default IP is set to "192.168.260.260".
       ```bash
       $ sdb connect 192.168.250.250
