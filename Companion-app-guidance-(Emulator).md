@@ -26,6 +26,7 @@
    ```
 
 6. How to develop MDE app
+
    https://github.com/Samsung/TAU/wiki/How-to-develop-companion-application
  
 # Make App Package
