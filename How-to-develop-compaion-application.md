@@ -1,6 +1,6 @@
 ## How to import and build tempalte app
 1. Run Tizen SDK
-2. Import Template 'Video.wgt'
+2. Import Template '[Video.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/Video.wgt)'
 3. Choose Tizen Project
 4. Choose 'Archive file' (global service): Template Video.wgt
 5. Choose your profile and Tizen version
