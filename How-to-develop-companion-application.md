@@ -1,4 +1,4 @@
-## How to import and build tempalte app
+## How to import and build template app
 1. Run Tizen SDK
 2. Import Template '[Video.wgt](https://raw.githubusercontent.com/Samsung/TAU/tau_1.2/tools/mde/Video.wgt)'
 
