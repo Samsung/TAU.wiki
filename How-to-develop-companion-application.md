@@ -14,6 +14,7 @@
 
 5. Choose your profile and Tizen version
 
+![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/1-5.png)
 
 6. Fix your codes
 7. Choose 'Build Signed Package'
