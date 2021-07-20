@@ -27,6 +27,9 @@
 
 ## App Folder Structure
 1. Template 'Video.wgt'
+
+![](https://github.com/Samsung/TAU/blob/tau_1.2/tools/mde/c-1.png)
+
 2. The host and client resources are simply packged in a single wgt file
 3. The host resource is running on Tizen devices and the client resource is running on Web Browser of any remote devices
 4. Please refer to 'Sample Code' below for more details.
