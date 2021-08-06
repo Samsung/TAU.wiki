@@ -92,8 +92,6 @@ $ sdb shell app_launcher -s QKatUa7aon.Service
 1. Install Sample App
 ```bash
 $ sdb root on
-# Forward device home server port from host device to emulator
-$ sdb forward tcp:9000 tcp:9000
 # Install app
 $ sdb install /PATH/TO/Video.wgt
 ```
