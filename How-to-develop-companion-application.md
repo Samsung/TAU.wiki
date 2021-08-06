@@ -37,6 +37,8 @@
 ## Sample Code
 1. App configuration (Package ID is OZBS6gG8Jl in this example)
 
+   : For using the companion app, it have to set the <tizen:metadata key="d2dservice" value="enable"/> in config.xml
+
    **confix.xml**
    ``` xml
    <?xml version="1.0" encoding="UTF-8"?>
